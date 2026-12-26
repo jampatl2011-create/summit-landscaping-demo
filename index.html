@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Summit Landscaping</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7f5;
+            color: #20352a;
+        }
+        header {
+            background: #183d2b;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        h1 {
+            font-size: 42px;
+        }
+        .button {
+            display: inline-block;
+            background: #267a4b;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+         text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px !important;
+    }
+
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header nav a {
+        margin-right: 0 !important;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+    </style>
+</head>
+<body>
+    <header style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: #183d2b; color: white;">
+<div>
+ <h2 style="margin: 0 0 8px 0;">SUMMIT LANDSCAPING</h2>
+    <p style="font-size: 12px; letter-spacing: 2px; margin: 0;">LAWN CARE & LANDSCAPE DESIGN</p>
+</div>
+
+    <nav>
+        <a href="#home" style="color: white; margin-right: 25px; text-decoration: none;">Home</a>
+        <a href="#about" style="color: white; margin-right: 25px; text-decoration: none;">About</a>
+        <a href="#services" style="color: white; margin-right: 25px; text-decoration: none;">Services</a>
+        <a href="#contact" style="color: white; text-decoration: none;">Contact</a>
+    </nav>
+</header>
+
+   <section class="hero" id="home">
+
+<img
+   src="lawn.jpg"
+    alt="Landscaping project"
+    style="width: 100%; max-width: 850px; height: 350px; object-fit: cover; border-radius: 15px;"
+>
+
+        <h1>Beautiful Lawns. Better Living.</h1>
+        <p>Professional landscaping and lawn care for your home.</p>
+        <a class="button" href="mailto:hello@example.com">
+            Get a Free Quote
+        </a>
+    </section>
+    <section id="about" style="padding: 40px 20px; text-align: center; background: #f5f7f5;">
+  <h2>About Summit Landscaping</h2>
+  <p style="max-width: 650px; margin: 20px auto; line-height: 1.8;">
+    Summit Landscaping is dedicated to helping homeowners create
+    beautiful, welcoming outdoor spaces. From routine lawn care
+    to landscape design, we focus on quality, attention to detail,
+    and dependable service.
+  </p>
+</section>
+<section id="services" style="padding: 40px 20px; text-align: center; background: white;">
+    <h2>Our Services</h2>
+    <p>We help homeowners keep their outdoor spaces beautiful.</p>
+
+    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-top: 35px;">
+
+<div style="background: #f5f7f5; padding: 20px; border-radius: 12px; width: 220px; border: 1px solid #dce5df;">
+            <h3>Lawn Care</h3>
+            <p>Professional mowing and lawn maintenance.</p>
+        </div>
+
+<div style="background: #f5f7f5; padding: 20px; border-radius: 12px; width: 220px; border: 1px solid #dce5df;">
+            <h3>Landscape Design</h3>
+            <p>Beautiful outdoor spaces designed for your home.</p>
+        </div>
+
+<div style="background: #f5f7f5; padding: 20px; border-radius: 12px; width: 220px; border: 1px solid #dce5df;">
+            <h3>Garden Maintenance</h3>
+            <p>Keeping your plants and gardens healthy.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" style="background: #183d2b; color: white; text-align: center; padding: 60px 20px;">
+<h2>Ready to Transform Your Yard?</h2>
+    <p>Contact Summit Landscaping for a free consultation.</p>
+
+    <a href="mailto:hello@example.com"
+       style="display: inline-block; background: white; color: #183d2b; padding: 15px 25px; border-radius: 8px; text-decoration: none; font-weight: bold;">
+        Contact Us
+    </a>
+</section>
+<p style="text-align: center; padding: 15px; background: #eef4ef; color: #20352a; margin: 0;">
+  Demo website created for portfolio purposes. Summit Landscaping is a fictional business.
+</p>
+<footer style="background: #10291e; color: white; text-align: center; padding: 30px 20px;">
+    <h3>SUMMIT LANDSCAPING</h3>
+    <p>Professional Lawn Care & Landscaping</p>
+    <p>Contact: hello@example.com</p>
+    <p>&copy; 2026 Summit Landscaping. All rights reserved.</p>
+</footer>
+</body>
+</html>
